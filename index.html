@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maliha Mobassira — Portfolio</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main styles -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- Media queries & small overrides -->
+  <link rel="stylesheet" href="mediaqueries.css" />
+
+  <!-- Meta for theme color -->
+  <meta name="theme-color" content="#0f1724" />
+</head>
+<body>
+  <!-- STICKY NAV -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">Mst.<span class="accent">Maliha</span> Mobassira</a>
+
+      <nav class="nav" id="desktop-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#about" data-link>About</a></li>
+          <li><a href="#experience" data-link>Experience</a></li>
+          <li><a href="#projects" data-link>Projects</a></li>
+          <li><a href="#contact" data-link>Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-ghost" id="download-cv" title="Download CV">Download CV</button>
+        <button class="btn btn-primary" id="open-auth">Login / Sign up</button>
+
+        <button id="hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <nav class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <ul>
+        <li><a href="#about" data-link-mobile>About</a></li>
+        <li><a href="#experience" data-link-mobile>Experience</a></li>
+        <li><a href="#projects" data-link-mobile>Projects</a></li>
+        <li><a href="#contact" data-link-mobile>Contact</a></li>
+        <li><a href="#auth" id="mobile-auth">Login / Sign up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO / PROFILE -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-card">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1 class="hero-title">Mst. <span class="accent">Maliha Mobassira</span></h1>
+          <p class="hero-sub">Final Year CSE Student • ML & NLP • Aspiring Developer</p>
+
+          <div class="hero-actions">
+            <a href="./assets/resume-example.pdf" class="btn btn-outline" download>Download CV</a>
+            <a href="#contact" class="btn btn-primary">Contact</a>
+          </div>
+
+          <div class="socials" aria-hidden="false">
+            <!-- Replace with your real profile links -->
+            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <img src="./assets/linkedin.png" alt="LinkedIn" class="icon"/>
+            </a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <img src="./assets/github.png" alt="GitHub" class="icon"/>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="profile-frame">
+            <img src="./assets/profile-pic.jpg" alt="Maliha profile" class="profile-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container">
+      <div class="section-header">
+        <p class="section-eyebrow">Get To Know</p>
+        <h2 class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card">
+          <img src="./assets/about-pic.avif" alt="About Maliha" class="about-image">
+        </div>
+
+        <div class="about-details">
+          <div class="stats">
+            <div class="stat">
+              <div class="stat-value">2+ <span class="stat-muted">yrs</span></div>
+              <div class="stat-label">Frontend Development</div>
+            </div>
+            <div class="stat">
+              <div class="stat-value">B.Sc <span class="stat-muted">CSE</span></div>
+              <div class="stat-label">Ongoing / Urea Sar Karkhana College</div>
+            </div>
+            <div class="stat">
+              <div class="stat-value">Research <span class="stat-muted">2</span></div>
+              <div class="stat-label">Papers / Symposiums</div>
+            </div>
+          </div>
+
+          <div class="about-text">
+            <p>
+              Hi — I'm Maliha. I build reproducible ML models and practical demos.
+              Currently exploring <strong>JavaScript, React, Node.js, Express, PostgreSQL</strong>, and working on NLP summarization.
+            </p>
+
+            <ul class="skill-list" aria-label="Skills">
+              <li>Machine Learning • Ensemble Methods</li>
+              <li>Computer Vision • Facial Emotion Detection</li>
+              <li>NLP • Text Summarization (ongoing)</li>
+              <li>Web • React, Node, Responsive UI</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section container">
+      <div class="section-header">
+        <p class="section-eyebrow">Explore My</p>
+        <h2 class="section-title">Experience</h2>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card reveal">
+          <h3>Research Papers</h3>
+          <p class="muted">Symposium / Conferences</p>
+          <ul class="project-list">
+            <li>
+              <strong>Advanced machine learning approaches for accurate sugarcane yield prediction with ensemble techniques</strong>
+              <div class="small-muted">Symposium: Advanced ML Approaches — Ensemble methods, preprocessing, stacking</div>
+            </li>
+            <li>
+              <strong>Intelligent Detection of Speech Delay and Autism Traits using ML: An association rule mining approach</strong>
+              <div class="small-muted">Symposium: Healthcare & ML — association rule mining + classification</div>
+            </li>
+          </ul>
+        </article>
+
+        <article class="card reveal">
+          <h3>Class Projects</h3>
+          <p class="muted">Academic</p>
+          <ul class="project-list">
+            <li>
+              <strong>Facial Emotion Detection</strong>
+              <div class="small-muted">OpenCV + CNN demo — realtime webcam demo & training scripts</div>
+            </li>
+            <li>
+              <strong>NLP — Text Summarization</strong>
+              <div class="small-muted">Ongoing: extractive & abstractive experiments with transformer models</div>
+            </li>
+          </ul>
+        </article>
+
+        <article class="card reveal">
+          <h3>Other</h3>
+          <p class="muted">Tools & Workflows</p>
+          <ul class="project-list">
+            <li>Git / GitHub — reproducible repos</li>
+            <li>Jupyter Notebooks, model evaluation & visualizations</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container">
+      <div class="section-header">
+        <p class="section-eyebrow">Browse My Recent</p>
+        <h2 class="section-title">Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Example project card: replace repo/demo links with real ones -->
+        <article class="project-card reveal">
+          <div class="project-card-media">
+            <img src="./assets/project-sugarcane.jpg" alt="Sugarcane yield" class="project-img">
+          </div>
+          <div class="project-card-body">
+            <h3>Sugarcane Yield Prediction (Research)</h3>
+            <p class="muted">Ensemble ML • RandomForest • XGBoost • Stacking</p>
+            <p class="project-desc">
+              Ensemble approaches to improve accuracy of sugarcane yield forecasting. Feature engineering + stacking models.
+            </p>
+            <div class="card-actions">
+              <a class="btn btn-outline small" href="#" target="_blank" rel="noopener">Code</a>
+              <a class="btn small" href="#" target="_blank" rel="noopener">Paper / PDF</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card-media">
+            <img src="./assets/project-speech.jpg" alt="Speech detection" class="project-img">
+          </div>
+          <div class="project-card-body">
+            <h3>Speech Delay & Autism Detection</h3>
+            <p class="muted">Association rule mining • Classification</p>
+            <p class="project-desc">
+              Mining behavioral patterns to detect early signs of speech delay and autism traits with interpretable rules.
+            </p>
+            <div class="card-actions">
+              <a class="btn btn-outline small" href="#" target="_blank" rel="noopener">Code</a>
+              <a class="btn small" href="#" target="_blank" rel="noopener">Paper / PDF</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card-media">
+            <img src="./assets/Facial Emotion Detection.jpg" alt="Emotion detection" class="project-img">
+          </div>
+          <div class="project-card-body">
+            <h3>Facial Emotion Detection</h3>
+            <p class="muted">CNN • OpenCV • Demo UI</p>
+            <p class="project-desc">
+              Real-time webcam demo for emotion classification + training scripts.
+            </p>
+            <div class="card-actions">
+              <a class="btn btn-outline small" href="#" target="_blank" rel="noopener">Code</a>
+              <a class="btn small" href="#" target="_blank" rel="noopener">Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card-media">
+            <img src="./assets/project-nlp.jpg" alt="NLP summarization" class="project-img">
+          </div>
+          <div class="project-card-body">
+            <h3>NLP — Text Summarization (Ongoing)</h3>
+            <p class="muted">Transformers • Extractive & Abstractive</p>
+            <p class="project-desc">
+              Working on summarization pipelines for Bengali,English and Banglish long-form texts. Preprocessing to deployment experiments.
+            </p>
+            <div class="card-actions">
+              <a class="btn btn-outline small" href="#" target="_blank" rel="noopener">Code</a>
+              <a class="btn small" href="#" target="_blank" rel="noopener">Notebook</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container">
+      <div class="section-header">
+        <p class="section-eyebrow">Get In Touch</p>
+        <h2 class="section-title">Contact</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card card reveal">
+          <h3>Email</h3>
+          <p class="muted">Available for internships & collaborations</p>
+          <a class="contact-link" href="mailto:mmobassira389@gmail.com">mmobassira389@gmail.com</a>
+
+          <div class="small-socials">
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">
+              <img src="./assets/linkedin.png" alt="LinkedIn" class="icon-small">
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+              <img src="./assets/github.png" alt="GitHub" class="icon-small">
+            </a>
+          </div>
+        </div>
+
+        <form id="message-form" class="contact-form card reveal" autocomplete="off">
+          <label>
+            <span class="label">Your name</span>
+            <input type="text" name="name" required placeholder="Your full name">
+          </label>
+          <label>
+            <span class="label">Your email</span>
+            <input type="email" name="email" required placeholder="mmobassira389@gmail.com">
+          </label>
+          <label>
+            <span class="label">Message</span>
+            <textarea name="message" rows="5" required placeholder="Write a short message..."></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Send message</button>
+            <button type="reset" class="btn btn-ghost">Reset</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- AUTH MODAL (Login / Signup) -->
+  <div class="modal-backdrop" id="auth-modal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+      <button class="modal-close" id="close-auth" aria-label="Close">✕</button>
+
+      <div class="modal-content">
+        <h2 id="auth-title">Welcome</h2>
+
+        <div class="tabs">
+          <button class="tab active" data-tab="login">Login</button>
+          <button class="tab" data-tab="signup">Sign up</button>
+        </div>
+
+        <div class="tab-panels">
+          <form id="login-form" class="auth-form" data-panel="login" autocomplete="username">
+            <label><span class="label">Email</span><input type="email" name="email" placeholder="you@example.com" required></label>
+            <label><span class="label">Password</span><input type="password" name="password" placeholder="password" required></label>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Login</button>
+            </div>
+            <div class="note muted">This is a front-end mock. Replace with backend or Firebase for production.</div>
+          </form>
+
+          <form id="signup-form" class="auth-form" data-panel="signup" hidden autocomplete="new-password">
+            <label><span class="label">Full name</span><input type="text" name="name" placeholder="Your full name" required></label>
+            <label><span class="label">Email</span><input type="email" name="email" placeholder="you@example.com" required></label>
+            <label><span class="label">Password</span><input type="password" name="password" placeholder="choose a password" required></label>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Create account</button>
+            </div>
+            <div class="note muted">Accounts are saved locally only for demo purposes.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="copyright">© <span id="year">2025</span> Mst.Maliha Mobassira. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
+

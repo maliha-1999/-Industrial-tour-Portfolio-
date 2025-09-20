@@ -1,0 +1,23 @@
+/* mediaqueries.css - additional responsive tweaks and minor overrides */
+
+/* small phones */
+@media screen and (max-width:480px){
+  .hero-title{font-size:1.6rem}
+  .hero-sub{font-size:0.95rem}
+  .profile-frame{width:240px;height:240px}
+  .icon{height:28px}
+  .btn{padding:0.5rem 0.75rem;font-size:0.95rem}
+  .section-title{font-size:1.25rem}
+  .brand{font-size:0.95rem}
+  .hero-card{padding:1.25rem}
+  .modal{padding:1rem}
+}
+
+/* mobile menu visible when open (JS toggles data-open attr) */
+.mobile-menu[aria-hidden="false"]{display:block}
+
+/* small visual polish for reduced motion users */
+@media (prefers-reduced-motion: reduce){
+  *{transition:none!important}
+  .reveal{transition:none!important}
+}
